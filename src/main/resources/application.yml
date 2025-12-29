@@ -1,0 +1,22 @@
+server:
+  port: 18080
+spring:
+  application:
+    name: ai-outfit
+  main:
+    allow-circular-references: true
+    lazy-initialization: false
+  aop:
+    proxy-target-class: true
+  codec:
+    max-in-memory-size: 10MB
+  servlet:
+    multipart:
+      max-file-size: 1073741824
+      max-request-size: 6442450944
+      enabled: true
+      file-size-threshold: 2048
+  ai:
+    openai:
+      api-key: sk-2408dd78e58b418f82789c707e1196eb
+      base-url: https://api.deepseek.com
