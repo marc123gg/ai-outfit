@@ -2,7 +2,7 @@ server:
   port: 18080
 spring:
   application:
-    name: ai-outfit
+    name: ai-outfit-admin
   main:
     allow-circular-references: true
     lazy-initialization: false
@@ -20,3 +20,5 @@ spring:
     openai:
       api-key: sk-2408dd78e58b418f82789c707e1196eb
       base-url: https://api.deepseek.com
+    deepseek:
+      api-key: sk-2408dd78e58b418f82789c707e1196eb

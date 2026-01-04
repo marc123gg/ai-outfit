@@ -1,4 +1,4 @@
-package cn.lvress.aioutfit;
+package cn.lvress.ai.outfit.admin;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
